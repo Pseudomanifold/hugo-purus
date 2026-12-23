@@ -17,6 +17,7 @@ a:visited
   font-family: 'Equity OT';
   font-style: normal;
   font-weight: normal;
+  font-display: swap;
   src: url(/webfonts/equity_ot_a_regular.woff2) format('woff2');
 }
 
@@ -24,6 +25,7 @@ a:visited
   font-family: 'Equity OT';
   font-style: italic;
   font-weight: normal;
+  font-display: swap;
   src: url(/webfonts/equity_ot_a_italic.woff2) format('woff2');
 }
 
@@ -31,6 +33,7 @@ a:visited
   font-family: 'Equity OT';
   font-style: normal;
   font-weight: bold;
+  font-display: swap;
   src: url(/webfonts/equity_ot_a_bold.woff2) format('woff2');
 }
 
@@ -38,6 +41,7 @@ a:visited
   font-family: 'Equity OT';
   font-style: italic;
   font-weight: bold;
+  font-display: swap;
   src: url(/webfonts/equity_ot_a_bold_italic.woff2) format('woff2');
 }
 
@@ -46,7 +50,6 @@ body
   line-height: 1.5;
 
   font-family: 'Equity OT', serif;
-  font-display: swap;
   font-size: 1.25em;
   max-width: 960px;
 
